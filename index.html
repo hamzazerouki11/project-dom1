@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier d'Achat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mon Panier</h1>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- Article 1 -->
+            <div class="cart-item" data-price="29.99">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=150&h=150&fit=crop" alt="Article 1">
+                <div class="item-details">
+                    <h3>T-Shirt Premium</h3>
+                    <p class="item-description">Coton 100% biologique</p>
+                    <p class="item-price">29.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="cart-item" data-price="49.99">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=150&h=150&fit=crop" alt="Article 2">
+                <div class="item-details">
+                    <h3>Jean Slim</h3>
+                    <p class="item-description">Denim stretch confortable</p>
+                    <p class="item-price">49.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="cart-item" data-price="89.99">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=150&h=150&fit=crop" alt="Article 3">
+                <div class="item-details">
+                    <h3>Veste en Cuir</h3>
+                    <p class="item-description">Cuir véritable de qualité</p>
+                    <p class="item-price">89.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 4 -->
+            <div class="cart-item" data-price="19.99">
+                <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=150&h=150&fit=crop" alt="Article 4">
+                <div class="item-details">
+                    <h3>Casquette Sport</h3>
+                    <p class="item-description">Ajustable, respirante</p>
+                    <p class="item-price">19.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 5 -->
+            <div class="cart-item" data-price="39.99">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=150&h=150&fit=crop" alt="Article 5">
+                <div class="item-details">
+                    <h3>Baskets Running</h3>
+                    <p class="item-description">Légères et confortables</p>
+                    <p class="item-price">39.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 6 -->
+            <div class="cart-item" data-price="24.99">
+                <img src="https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=150&h=150&fit=crop" alt="Article 6">
+                <div class="item-details">
+                    <h3>Ceinture Cuir</h3>
+                    <p class="item-description">Élégante et durable</p>
+                    <p class="item-price">24.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 7 -->
+            <div class="cart-item" data-price="15.99">
+                <img src="https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=150&h=150&fit=crop" alt="Article 7">
+                <div class="item-details">
+                    <h3>Chaussettes Pack x3</h3>
+                    <p class="item-description">Coton respirant</p>
+                    <p class="item-price">15.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 8 -->
+            <div class="cart-item" data-price="59.99">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=150&h=150&fit=crop" alt="Article 8">
+                <div class="item-details">
+                    <h3>Sweat à Capuche</h3>
+                    <p class="item-description">Molleton épais et doux</p>
+                    <p class="item-price">59.99 €</p>
+                </div>
+                <div class="item-actions">
+                    <button class="like-btn">♡</button>
+                    <div class="quantity-controls">
+                        <button class="minus-btn">-</button>
+                        <span class="quantity">1</span>
+                        <button class="plus-btn">+</button>
+                    </div>
+                    <button class="delete-btn">🗑️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <h2>Total: <span id="totalPrice">380.92 €</span></h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
